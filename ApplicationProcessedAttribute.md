@@ -1,7 +1,7 @@
 ﻿# ApplicationProcessedAttribute Class
 ## Syntax
 ```c#
-[AttributeUsage(AttributeTargets.Event]
+[AttributeUsage(AttributeTargets.Event)]
 public sealed class ApplicationProcessedAttribute:Attribute
 ```
 ## Constructors

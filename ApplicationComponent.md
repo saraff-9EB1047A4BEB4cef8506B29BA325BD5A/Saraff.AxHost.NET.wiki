@@ -23,7 +23,7 @@ protected virtual void Construct(ReadOnlyCollection<object> args)
 The base class for custom components that require hosting in unmanaged code.
 ## Examples
 ```c#
-[ApplicationComponent](ApplicationComponent)
+[ApplicationComponent]
 public sealed partial class ScanComponent:ApplicationComponent {
 
     public ScanComponent() {
@@ -46,22 +46,22 @@ public sealed partial class ScanComponent:ApplicationComponent {
 
     // ...
 
-    [ApplicationProcessed](ApplicationProcessed)
+    [ApplicationProcessed]
     public void LoadDS(int index) {
         // ...
     }
 
-    [ApplicationProcessed](ApplicationProcessed)
+    [ApplicationProcessed]
     public void Acquire() {
         // ...
     }
 
     // ...
 
-    [ApplicationProcessed](ApplicationProcessed)
+    [ApplicationProcessed]
     public event EventHandler Uploading;
 
-    [ApplicationProcessed](ApplicationProcessed)
+    [ApplicationProcessed]
     public event EventHandler Uploaded;
 
     // ...
