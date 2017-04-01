@@ -23,7 +23,7 @@ protected virtual void Construct(ReadOnlyCollection<object> args)
 The base class for a users controls that require hosting in unmanaged code.
 ## Examples
 ```c#
-[ApplicationControl](ApplicationControl)
+[ApplicationControl]
 public sealed partial class ScanControl:ApplicationControl {
 
     protected override void Construct(ReadOnlyCollection<object> args) {
@@ -42,15 +42,15 @@ public sealed partial class ScanControl:ApplicationControl {
 
     // ...
 
-    [ApplicationProcessed](ApplicationProcessed)
+    [ApplicationProcessed]
     public void _LoadDS() {
         // ...
     }
 
-    [ApplicationProcessed](ApplicationProcessed)
+    [ApplicationProcessed]
     public event EventHandler Uploading;
 
-    [ApplicationProcessed](ApplicationProcessed)
+    [ApplicationProcessed]
     public event EventHandler Uploaded;
 
 }

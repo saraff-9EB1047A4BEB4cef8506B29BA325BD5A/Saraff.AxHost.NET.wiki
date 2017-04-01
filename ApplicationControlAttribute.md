@@ -1,7 +1,7 @@
 ﻿# ApplicationControlAttribute Class
 ## Syntax
 ```c#
-[AttributeUsage(AttributeTargets.Class, AllowMultiple=false, Inherited=false)](AttributeUsage(AttributeTargets.Class,-AllowMultiple=false,-Inherited=false))
+[AttributeUsage(AttributeTargets.Class, AllowMultiple=false, Inherited=false)]
 public sealed class ApplicationControlAttribute:Attribute
 ```
 ## Constructors
@@ -37,7 +37,7 @@ public int Height {get; set;}
 Indicates that the control require hosting on applications with unmanaged code. 
 ## Examples
 ```c#
-[ApplicationControl(Width=640,Height=480)](ApplicationControl(Width=640,Height=480))
+[ApplicationControl(Width=640,Height=480)]
 public sealed partial class ScanControl:ApplicationControl {
     // ...
 }

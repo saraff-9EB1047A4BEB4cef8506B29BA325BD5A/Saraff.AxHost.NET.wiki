@@ -1,7 +1,7 @@
 ﻿# ApplicationProcessedAttribute Class
 ## Syntax
 ```c#
-[AttributeUsage(AttributeTargets.Event](AttributeTargets.Method,AllowMultiple=false,Inherited=false))
+[AttributeUsage(AttributeTargets.Event]
 public sealed class ApplicationProcessedAttribute:Attribute
 ```
 ## Constructors
@@ -19,7 +19,7 @@ Indicates that a method may be called from unmanaged code or a event may be proc
 
 C#
 ```c#
-[ApplicationProcessed](ApplicationProcessed)
+[ApplicationProcessed]
 public void Acquire() {
     // ...
 }
@@ -36,7 +36,7 @@ function __Acquire() {
 
 C#
 ```c#
-[ApplicationProcessed](ApplicationProcessed)
+[ApplicationProcessed]
 public event EventHandler Uploading;
 ```
 

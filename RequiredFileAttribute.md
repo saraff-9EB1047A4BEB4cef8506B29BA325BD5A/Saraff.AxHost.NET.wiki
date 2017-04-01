@@ -1,7 +1,7 @@
 ﻿# RequiredFileAttribute Class
 ## Syntax
 ```c#
-[AttributeUsage(AttributeTargets.Class](AttributeTargets.Assembly,-AllowMultiple=true,-Inherited=false))
+[AttributeUsage(AttributeTargets.Class]
 public sealed class RequiredFileAttribute:Attribute
 ```
 ## Constructors
@@ -25,6 +25,6 @@ public string FileName {get;}
 Indicates that the specified file is required for the application.
 ## Examples
 ```c#
-[assembly: RequiredFile("Saraff.Twain.dll")](assembly_-RequiredFile(_Saraff.Twain.dll_))
-[assembly: RequiredFile("Saraff.Tiff.dll")](assembly_-RequiredFile(_Saraff.Tiff.dll_))
+[assembly: RequiredFile("Saraff.Twain.dll")]
+[assembly: RequiredFile("Saraff.Tiff.dll")]
 ```

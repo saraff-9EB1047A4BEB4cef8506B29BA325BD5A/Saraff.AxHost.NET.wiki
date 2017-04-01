@@ -1,7 +1,7 @@
 ﻿# ApplicationComponentAttribute Class
 ## Syntax
 ```c#
-[AttributeUsage(AttributeTargets.Class, AllowMultiple=false, Inherited=false)](AttributeUsage(AttributeTargets.Class,-AllowMultiple=false,-Inherited=false))
+[AttributeUsage(AttributeTargets.Class, AllowMultiple=false, Inherited=false)]
 public sealed class ApplicationComponentAttribute:Attribute
 ```
 ## Constructors
@@ -16,7 +16,7 @@ public ApplicationComponentAttribute()
 Indicates that the component require hosting on applications with unmanaged code.
 ## Examples
 ```c#
-[ApplicationComponent](ApplicationComponent)
+[ApplicationComponent]
 public sealed partial class ScanComponent:ApplicationComponent {
     // ...
 }

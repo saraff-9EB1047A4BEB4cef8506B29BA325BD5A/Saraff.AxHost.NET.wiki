@@ -1,15 +1,15 @@
 ﻿# AxHostControl Class
 ## Syntax
 ```c#
-[ComVisible(true)](ComVisible(true))
-[ProgId("Saraff.AxHost.AxHostControl")](ProgId(_Saraff.AxHost.AxHostControl_))
-[Guid("83368D28-D24A-4543-9B1A-6D7B0152C54F")](Guid(_83368D28-D24A-4543-9B1A-6D7B0152C54F_))
-[ClassInterface(ClassInterfaceType.None)](ClassInterface(ClassInterfaceType.None))
-[ComDefaultInterface(typeof(IAxHost))](ComDefaultInterface(typeof(IAxHost)))
-[ComSourceInterfaces(typeof(IAxHostEvents))](ComSourceInterfaces(typeof(IAxHostEvents)))
-[DefaultProperty("ApplicationControlName")](DefaultProperty(_ApplicationControlName_))
-[DefaultEvent("FireEvent")](DefaultEvent(_FireEvent_))
-[Description("Предоставляет хостинг для пользовательских элементов управления в приложениях c неуправляемым кодом.")](Description(_Предоставляет-хостинг-для-пользовательских-элементов-управления-в-приложениях-c-неуправляемым-кодом._))
+[ComVisible(true)]
+[ProgId("Saraff.AxHost.AxHostControl")]
+[Guid("83368D28-D24A-4543-9B1A-6D7B0152C54F")]
+[ClassInterface(ClassInterfaceType.None)]
+[ComDefaultInterface(typeof(IAxHost))]
+[ComSourceInterfaces(typeof(IAxHostEvents))]
+[DefaultProperty("ApplicationControlName")]
+[DefaultEvent("FireEvent")]
+[Description("Предоставляет хостинг для пользовательских элементов управления в приложениях c неуправляемым кодом.")]
 public sealed class AxHostControl:AxHostBaseControl, IAxHost
 ```
 ## Constructors
@@ -59,8 +59,8 @@ public void Load()
 /// </summary>
 /// <remarks>Имя имеет формат: "имя файла сборки"!"полное имя элемента управления"</remarks>
 /// <example>MyAssembly.dll!MyNamespace.MyControl</example>
-[DefaultValue("")](DefaultValue(__))
-[Category("Behavior")](Category(_Behavior_))
+[DefaultValue("")]
+[Category("Behavior")]
 public string ApplicationTypeName {get; set;}
 ```
 
@@ -75,7 +75,7 @@ public string WorkingDirectory {get; set;}
 /// <summary>
 /// Возникает в момент, когда необходимо обработать одно из событий пользовательского компонента.
 /// </summary>
-[Category("Action")](Category(_Action_))
+[Category("Action")]
 public event AxHostControlFireEventHandler FireEvent;
 ```
 ## Remarks

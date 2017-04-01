@@ -8,8 +8,8 @@
 
 ```c#
 // Типы параметров. Types of parameters.
-[ComVisible(true)](ComVisible(true))
-[Guid("CB73C100-5462-46DC-AFF1-E7B37845568E")](Guid(_CB73C100-5462-46DC-AFF1-E7B37845568E_))
+[ComVisible(true)]
+[Guid("CB73C100-5462-46DC-AFF1-E7B37845568E")]
 public enum ParamType {
     Int=1, // Целое число.
     Double=2, // Числос плавающей точкой.
@@ -24,7 +24,7 @@ public enum ParamType {
 ## Вызов метода без параметров. Invoke a method without parameters.
 **Объявление метода (C#) (_a method declaration_)**
 ```c#
-[ApplicationProcessed](ApplicationProcessed)
+[ApplicationProcessed]
 public int GetSourcesCount() {
     // ...
 }
@@ -38,7 +38,7 @@ _count=AxHost.PerformMethod(AxHost.CreateMethodDescriptor("GetSourcesCount"));
 ## Вызов метода с параметрами. Invoke a method with parameters.
 **Объявление метода (C#) (_a method declaration_)**
 ```c#
-[ApplicationProcessed](ApplicationProcessed)
+[ApplicationProcessed]
 public string GetSourceProductName(int index) {
     // ...
 }

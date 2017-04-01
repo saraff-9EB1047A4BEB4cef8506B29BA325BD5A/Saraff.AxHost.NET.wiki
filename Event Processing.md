@@ -10,7 +10,7 @@
 
 **Объявление и генерация события (C#)**
 ```c#
-[ApplicationProcessed](ApplicationProcessed)
+[ApplicationProcessed]
 public event EventHandler Uploaded;;
 ```
 

@@ -1,15 +1,15 @@
 ﻿# AxHostComponent Class
 ## Syntax
 ```c#
-[ComVisible(true)](ComVisible(true))
-[ProgId("Saraff.AxHost.AxHostComponent")](ProgId(_Saraff.AxHost.AxHostComponent_))
-[Guid("7067A712-CDFD-4780-B6C0-B8F68A9BA84F")](Guid(_7067A712-CDFD-4780-B6C0-B8F68A9BA84F_))
-[ClassInterface(ClassInterfaceType.None)](ClassInterface(ClassInterfaceType.None))
-[ComDefaultInterface(typeof(IAxHost))](ComDefaultInterface(typeof(IAxHost)))
-[ComSourceInterfaces(typeof(IAxHostEvents))](ComSourceInterfaces(typeof(IAxHostEvents)))
-[DefaultProperty("ApplicationComponentName")](DefaultProperty(_ApplicationComponentName_))
-[DefaultEvent("FireEvent")](DefaultEvent(_FireEvent_))
-[Description("Предоставляет хостинг для пользовательских компонентов в приложениях c неуправляемым кодом.")](Description(_Предоставляет-хостинг-для-пользовательских-компонентов-в-приложениях-c-неуправляемым-кодом._))
+[ComVisible(true)]
+[ProgId("Saraff.AxHost.AxHostComponent")]
+[Guid("7067A712-CDFD-4780-B6C0-B8F68A9BA84F")]
+[ClassInterface(ClassInterfaceType.None)]
+[ComDefaultInterface(typeof(IAxHost))]
+[ComSourceInterfaces(typeof(IAxHostEvents))]
+[DefaultProperty("ApplicationComponentName")]
+[DefaultEvent("FireEvent")])
+[Description("Предоставляет хостинг для пользовательских компонентов в приложениях c неуправляемым кодом.")]
 public sealed class AxHostComponent:Component, IAxHost
 ```
 ## Constructors
@@ -59,8 +59,8 @@ public void Load()
 /// </summary>
 /// <remarks>Имя имеет формат: "имя файла сборки"!"полное имя элемента управления"</remarks>
 /// <example>MyAssembly.dll!MyNamespace.MyControl</example>
-[DefaultValue("")](DefaultValue(__))
-[Category("Behavior")](Category(_Behavior_))
+[DefaultValue("")]
+[Category("Behavior")]
 public string ApplicationTypeName {get; set;}
 ```
 
@@ -75,7 +75,7 @@ public string WorkingDirectory {get; set;}
 /// <summary>
 /// Возникает в момент, когда необходимо обработать одно из событий пользовательского компонента.
 /// </summary>
-[Category("Action")](Category(_Action_))
+[Category("Action")]
 public event AxHostControlFireEventHandler FireEvent;
 ```
 ## Remarks
