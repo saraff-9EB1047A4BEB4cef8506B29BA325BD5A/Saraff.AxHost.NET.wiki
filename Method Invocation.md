@@ -52,4 +52,4 @@ _name = AxHost.PerformMethod(_method);
 ```
 
 [[content/Saraff.AxHost_SEQ.jpg]]
-[[download fullsize image | Saraff.AxHost_SEQ.jpg]]
+[[download fullsize image | content/Saraff.AxHost_SEQ.jpg]]
