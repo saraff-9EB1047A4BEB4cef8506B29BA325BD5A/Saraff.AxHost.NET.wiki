@@ -8,7 +8,7 @@
 [ComDefaultInterface(typeof(IAxHost))]
 [ComSourceInterfaces(typeof(IAxHostEvents))]
 [DefaultProperty("ApplicationComponentName")]
-[DefaultEvent("FireEvent")])
+[DefaultEvent("FireEvent")]
 [Description("Предоставляет хостинг для пользовательских компонентов в приложениях c неуправляемым кодом.")]
 public sealed class AxHostComponent:Component, IAxHost
 ```

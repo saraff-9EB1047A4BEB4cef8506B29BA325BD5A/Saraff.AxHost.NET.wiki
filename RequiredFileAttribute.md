@@ -1,7 +1,7 @@
 ﻿# RequiredFileAttribute Class
 ## Syntax
 ```c#
-[AttributeUsage(AttributeTargets.Class]
+[AttributeUsage(AttributeTargets.Class)]
 public sealed class RequiredFileAttribute:Attribute
 ```
 ## Constructors

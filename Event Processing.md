@@ -11,7 +11,7 @@
 **Объявление и генерация события (C#)**
 ```c#
 [ApplicationProcessed]
-public event EventHandler Uploaded;;
+public event EventHandler Uploaded;
 ```
 
 ```c#
@@ -54,4 +54,4 @@ public sealed class UploadEventArgs:EventArgs {
 ```
 
 [[content/Saraff.AxHost_SEQ.jpg]]
-[[download fullsize image | content/Saraff.AxHost_SEQ.jpg]
+[[download fullsize image | content/Saraff.AxHost_SEQ.jpg]]
